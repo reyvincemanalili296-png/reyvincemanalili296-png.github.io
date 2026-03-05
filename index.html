@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover the Philippines</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f9ff;
+    scroll-behavior:smooth;
+}
+
+header{
+    background:linear-gradient(to right,#0077b6,#00b4d8);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+nav{
+    background:#023e8a;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+section{
+    padding:50px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#023e8a;
+}
+
+.card{
+    background:white;
+    margin-bottom:30px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.02);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>Discover the Philippines</h1>
+    <p>Explore the beauty of nature and adventure</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#palawan">Palawan</a>
+    <a href="#mayon">Mayon</a>
+    <a href="#boracay">Boracay</a>
+    <a href="#siargao">Siargao</a>
+</nav>
+
+<section id="palawan">
+    <h2>Palawan</h2>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Palawan Beach">
+        <div class="card-content">
+            <p>Palawan is known for its crystal-clear waters, limestone cliffs, and beautiful lagoons. It is often called the last frontier of the Philippines.</p>
+        </div>
+    </div>
+</section>
+
+<section id="mayon">
+    <h2>Mayon Volcano</h2>
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mayon_Volcano_and_the_Sleeping_Lion.jpg/1280px-Mayon_Volcano_and_the_Sleeping_Lion.jpg" alt="Mayon Volcano">
+        <div class="card-content">
+            <p>Mayon Volcano in Albay is famous for its perfect cone shape. It is one of the most iconic natural landmarks in the country.</p>
+        </div>
+    </div>
+</section>
+
+<section id="boracay">
+    <h2>Boracay</h2>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21" alt="Boracay Beach">
+        <div class="card-content">
+            <p>Boracay is known worldwide for its white sand beaches and vibrant nightlife. It is a top tourist destination.</p>
+        </div>
+    </div>
+</section>
+
+<section id="siargao">
+    <h2>Siargao</h2>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNj8ZYSbUVRZOkWSksnohi1PXHszm1OMGvbQ&s" alt="Siargao Island">
+        <div class="card-content">
+            <p>Siargao is the surfing capital of the Philippines. It is perfect for surfing, island hopping, and relaxing.</p>
+        </div>
+    </div>
+</section>
+
+
+
+</body>
+</html>
